@@ -1,0 +1,25 @@
+# Rehan Shaik — Portfolio
+
+> Rehan Shaik is an AI Engineer, full-stack developer and startup builder from Hyderabad, India. B.Tech CSE (AI & ML) at Vardhaman College of Engineering (2024-2028). This is his personal portfolio website.
+
+## About
+
+- Name: Rehan Shaik
+- Location: Hyderabad, India
+- Role: AI Engineer & Builder
+- Education: B.Tech CSE (AI & ML), Vardhaman College of Engineering
+- Contact: ozrehan06@outlook.com
+- GitHub: https://github.com/ozrehan
+- LinkedIn: https://www.linkedin.com/in/ozrehan
+
+## Projects
+
+- TraceMind — AI SRE incident memory agent: https://tracemind.run.place
+- Qelvyn — cloud GPU workstations for video editors: https://qelvyn.onrender.com
+- Framio — cloud video editing: https://framio.onrender.com
+- FactCheck Live — real-time AI fact-checking
+- Open source: merged PR to borglab/GTSAM; contributions to NumFOCUS, DBpedia and Julia projects
+
+## Site
+
+- Portfolio: https://rehan-portfolio.pages.dev/
